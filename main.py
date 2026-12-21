@@ -8,7 +8,8 @@ one whole level at a time; marks live in a bytearray and distances
 in two int lists. A meeting edge gives a candidate answer, and the
 search stops once the two frontier depths prove nothing shorter
 can still appear. Unreachable mazes answer -1. Single-row and
-single-column mazes fall out of the same stride arithmetic.
+single-column mazes fall out of the same stride arithmetic,
+with the bounds check guarding the first and last rows.
 """
 import os
 
