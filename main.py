@@ -7,7 +7,8 @@ Search runs from both ends, always expanding the smaller frontier
 one whole level at a time; marks live in a bytearray and distances
 in two int lists. A meeting edge gives a candidate answer, and the
 search stops once the two frontier depths prove nothing shorter
-can still appear. Unreachable mazes answer -1.
+can still appear. Unreachable mazes answer -1. Single-row and
+single-column mazes fall out of the same stride arithmetic.
 """
 import os
 

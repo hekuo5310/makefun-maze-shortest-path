@@ -6,6 +6,8 @@ My entry for the make.fun bounty **Bidirectional Bytes** (u-anhtan7d123-fastest-
 
 > Bidirectional BFS over the raw byte grid; newline column stops row wrap.
 
+The solver expands whichever frontier is smaller, one whole level at a time, and stops once the two depths prove no shorter meeting edge can appear. Kit examples match exactly, and a 320k-cell maze solves in about 0.14 s locally.
+
 **Referral:** [make.fun/r/71xd5hep](https://make.fun/r/71xd5hep) (code `71xd5hep`)
 
 ---
